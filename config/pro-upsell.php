@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Everything below ships in version 1.1.0.',
-        'pl' => 'Wszystko poniżej jest dostępne w wersji 1.1.0.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Ask about this product', 'desc' => 'An Ask a question about this product button on the product page opens a dialog where the shopper asks about that product without the quote list. The enquiry is stored as a quote request and emailed to the Quotlet recipient. Limited to 5 enquiries per hour per IP address.'],
@@ -55,8 +51,8 @@ return [
             'pl' => ['title' => 'Zamiana wyceny na zamówienie', 'desc' => 'Utwórz z zapytania oczekujące zamówienie WooCommerce. Zamówienie z zapytania zalogowanego klienta należy do tego klienta.'],
         ],
         [
-            'en' => ['title' => 'Customer quote accounts', 'desc' => 'Logged-in shoppers see past requests in My Account, with details and linked orders, and can load the items into a new quote.'],
-            'pl' => ['title' => 'Wyceny w koncie klienta', 'desc' => 'Zalogowani kupujący widzą na stronie Moje konto wcześniejsze zapytania, ich szczegóły i powiązane zamówienia, i mogą załadować pozycje do nowego zapytania.'],
+            'en' => ['title' => 'Quote requests in My Account', 'desc' => 'Logged-in shoppers see past requests in My Account, with details and linked orders, and can load the items into a new quote.'],
+            'pl' => ['title' => 'Zapytania na stronie Moje konto', 'desc' => 'Zalogowani kupujący widzą na stronie Moje konto wcześniejsze zapytania, ich szczegóły i powiązane zamówienia, i mogą załadować pozycje do nowego zapytania.'],
         ],
         [
             'en' => ['title' => 'CRM webhooks', 'desc' => 'Every new request is POSTed as JSON to your endpoint, with optional HMAC SHA256 signing, one retry and a test button.'],
