@@ -20,7 +20,7 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Ask about this product', 'desc' => 'An Ask a question about this product button on the product page opens a dialog where the shopper asks about that product without the quote list. The enquiry is stored as a quote request and emailed to the Quotlet recipient. Limited to 5 enquiries per hour per IP address.'],
-            'pl' => ['title' => 'Zapytanie o produkt', 'desc' => 'Przycisk "Ask a question about this product" na stronie produktu otwiera okno, w którym kupujący pyta o ten produkt bez listy zapytań. Zapytanie zapisuje się jako zapytanie ofertowe i trafia mailem do odbiorcy z Quotlet. Limit 5 zapytań na godzinę z jednego adresu IP.'],
+            'pl' => ['title' => 'Zapytanie o produkt', 'desc' => 'Przycisk "Zadaj pytanie o ten produkt" na stronie produktu otwiera okno, w którym kupujący pyta o ten produkt bez listy zapytań. Zapytanie zapisuje się jako zapytanie ofertowe i trafia mailem do odbiorcy z Quotlet. Limit 5 zapytań na godzinę z jednego adresu IP.'],
         ],
         [
             'en' => ['title' => 'File attachments on enquiries', 'desc' => 'The shopper attaches a PDF, JPG, PNG, WebP, Word, Excel or ZIP file up to 10 MB. It is stored under a random folder name, never linked publicly and deleted with the quote.'],
@@ -28,7 +28,7 @@ return [
         ],
         [
             'en' => ['title' => 'Counter-offers with Accept and pay', 'desc' => 'On the quote screen enter a negotiated price, an expiry date and a note, then Save and send offer. Accept and pay takes the customer to the payment page of an order at the offered price.'],
-            'pl' => ['title' => 'Kontroferty z akceptacją i płatnością', 'desc' => 'Na ekranie zapytania wpisz wynegocjowaną cenę, datę ważności i wiadomość, potem kliknij "Save and send offer". Klient po kliknięciu "Accept and pay" trafia na stronę płatności zamówienia w oferowanej cenie.'],
+            'pl' => ['title' => 'Kontroferty z akceptacją i płatnością', 'desc' => 'Na ekranie zapytania wpisz wynegocjowaną cenę, datę ważności i wiadomość, potem kliknij "Zapisz i wyślij ofertę". Klient po kliknięciu "Zaakceptuj i zapłać" trafia na stronę płatności zamówienia w oferowanej cenie.'],
         ],
         [
             'en' => ['title' => 'Quote on out of stock', 'desc' => 'Out-of-stock products switch to quote mode, so the shopper asks instead of leaving. A variable product switches when none of its variations is in stock.'],
