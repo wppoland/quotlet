@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.3.13
+Stable tag: 1.3.14
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,7 +89,7 @@ Quotlet Pro adds:
 * CSV export
 * PDF quotes
 * Quote-to-order
-* Customer quote accounts
+* Quote requests in My Account
 * CRM webhooks
 * Qualification questions
 
@@ -169,6 +169,9 @@ This plugin does not connect to, send data to, or load anything from any externa
 Quotlet is fully translatable and ships the `quotlet.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.3.14 =
+* PRO notice card "Customer quote accounts" renamed to "Quote requests in My Account", which is what the PRO adds (a list in My Account). Removed an unused field from the PRO notice config that still carried old release wording.
 
 = 1.3.13 =
 * PRO notice on the settings screen: plainer wording and plain quotes in the feature cards.
