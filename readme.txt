@@ -89,7 +89,7 @@ Quotlet Pro adds:
 * CSV export
 * PDF quotes
 * Quote-to-order
-* Customer quote accounts
+* Quote requests in My Account
 * CRM webhooks
 * Qualification questions
 
