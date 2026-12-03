@@ -1,6 +1,6 @@
 === Quotlet - Request a Quote for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, request a quote, quote, b2b, hide price
+Tags: request a quote, request a quote button, woocommerce request for quote, quote request, hide price
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
