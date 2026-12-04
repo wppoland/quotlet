@@ -168,6 +168,12 @@ This plugin does not connect to, send data to, or load anything from any externa
 
 Quotlet is fully translatable and ships the `quotlet.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Quotlet stores each quote request (name, email, company, message, chosen products, the account ID if logged in) as a private post in your WordPress database, keeps the visitor's quote list in a first-party cookie, emails the request to the shop and a confirmation to the visitor, and sends no data to external services.
+
+Full details: [plogins.com/quotlet/privacy/](https://plogins.com/quotlet/privacy/)
+
 == Changelog ==
 
 = 1.3.15 =

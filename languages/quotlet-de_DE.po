@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Estimate - Request a Quote for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/quotlet\n"
-"POT-Creation-Date: 2026-11-25T14:32:00+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:46:52+00:00\n"
 "PO-Revision-Date: 2026-07-28T12:00:00+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -602,3 +602,9 @@ msgid_plural ""
 "%d saved items are sold the usual way and are not added to the quote."
 msgstr[0] ""
 msgstr[1] ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:390
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
