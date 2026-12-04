@@ -2,10 +2,11 @@
 /**
  * Uninstall cleanup for Estimate.
  *
- * Runs when the plugin is deleted from wp-admin. Removes the plugin's options.
- * Submitted quote requests (the estimate_quote custom post type) and the
- * per-product quote flag are intentionally left in place: they are merchant
- * content that should survive a reinstall and can be removed manually.
+ * Runs when the plugin is deleted from wp-admin. Removes the plugin's options
+ * and every submitted quote request (the estimate_quote custom post type, which
+ * holds customer names, emails and messages). The per-product quote flag holds
+ * no personal data and is merchant configuration, so it stays; so does the page
+ * that carries the [estimate_quote] shortcode, which the merchant created.
  *
  * @package Estimate
  */
@@ -22,6 +23,22 @@ function estimate_uninstall_site(): void
     delete_option('estimate_settings');
     delete_option('estimate_db_version');
     delete_option('estimate_quote_page_id');
+
+    // Quote requests hold customer data: delete them (meta goes with each post).
+    do {
+        $ids = get_posts([
+            'post_type'      => 'estimate_quote',
+            'post_status'    => ['any', 'trash'], // 'any' skips the trash
+            'fields'         => 'ids',
+            'posts_per_page' => 100,
+            'no_found_rows'  => true,
+        ]);
+        $gone = 0;
+        foreach ($ids as $id) {
+            $gone += wp_delete_post((int) $id, true) ? 1 : 0;
+        }
+        // Stop when nothing was deleted: another plugin may veto the deletion.
+    } while ($gone > 0);
 }
 
 // Options are per site, so a network uninstall has to visit every site.

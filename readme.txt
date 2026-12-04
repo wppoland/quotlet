@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.3.15
+Stable tag: 1.3.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,7 +51,7 @@ requests are welcome there.
 * The add-to-quote flow works without JavaScript; the markup uses labels and ARIA attributes and reflows on small screens.
 * Ships with a POT file for translation; translations come from translate.wordpress.org language packs.
 * Declares HPOS and cart/checkout blocks compatibility.
-* On delete, removes its own options; saved quote requests are kept so a reinstall doesn't lose them.
+* On delete, removes its own options and all saved quote requests. The per-product quote switch and your quote page stay.
 
 = The [estimate_quote] shortcode =
 
@@ -170,11 +170,14 @@ Quotlet is fully translatable and ships the `quotlet.pot` template. Translations
 
 == Privacy ==
 
-Quotlet stores each quote request (name, email, company, message, chosen products, the account ID if logged in) as a private post in your WordPress database, keeps the visitor's quote list in a first-party cookie, emails the request to the shop and a confirmation to the visitor, and sends no data to external services.
+Quotlet stores each quote request (name, email, company, message, chosen products, the account ID if logged in) as a private post in your WordPress database, keeps the visitor's quote list in a first-party cookie, emails the request to the shop and a confirmation to the visitor, and sends no data to external services. Deleting the plugin removes its options and every saved quote request. The per-product quote switch (`_estimate_quote_enabled`, no personal data) and your quote page stay.
 
 Full details: [plogins.com/quotlet/privacy/](https://plogins.com/quotlet/privacy/)
 
 == Changelog ==
+
+= 1.3.16 =
+* Fixed: deleting the plugin now also deletes saved quote requests (name, email, company, message). The per-product quote switch and the page that carries the quote shortcode stay, because the shop owner set them up.
 
 = 1.3.15 =
 * PRO notice (Polish): quotes the PRO buttons the way Quotlet Pro's Polish translation shows them ("Zadaj pytanie o ten produkt", "Zapisz i wyślij ofertę", "Zaakceptuj i zapłać").
