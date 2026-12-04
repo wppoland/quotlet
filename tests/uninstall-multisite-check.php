@@ -22,11 +22,15 @@ function delete_option(string $name): void { $GLOBALS['deleted'][] = $GLOBALS['b
 function delete_transient(string $name): void { $GLOBALS['deleted'][] = $GLOBALS['blog'] . ':transient:' . $name; }
 function delete_metadata(string $type, int $id, string $key, string $value = '', bool $all = false): void { $GLOBALS['deleted'][] = 'user:' . $key; }
 
+// Two quote posts per site, then none.
+function get_posts(array $args): array { return ($GLOBALS['left'][$GLOBALS['blog']] ?? 2) > 0 ? [10 * $GLOBALS['blog'] + 1, 10 * $GLOBALS['blog'] + 2] : []; }
+function wp_delete_post(int $id, bool $force) { $GLOBALS['deleted'][] = $GLOBALS['blog'] . ':post:' . $id; $GLOBALS['left'][$GLOBALS['blog']] = 0;  return true; }
+
 require __DIR__ . '/../uninstall.php';
 
 $expected = ['user:estimate_pro_banner_dismissed'];
 foreach ([1, 2, 3] as $site) {
-    array_push($expected, "{$site}:estimate_settings", "{$site}:estimate_db_version", "{$site}:estimate_quote_page_id");
+    array_push($expected, "{$site}:estimate_settings", "{$site}:estimate_db_version", "{$site}:estimate_quote_page_id", "{$site}:post:" . (10 * $site + 1), "{$site}:post:" . (10 * $site + 2));
 }
 sort($expected);
 sort($deleted);
