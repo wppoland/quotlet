@@ -67,6 +67,8 @@ empty it shows a short message with a link back to the shop instead.
 * [Shortlist - Wishlist for WooCommerce](https://plogins.com/plogins-shortlist/) - the wishlist gets a "Request a quote for these items" button that adds the saved quote products to the quote, each once, and opens the quote page. Saved items that are not quote products are left out, and a note says how many.
 * [Shelfora - Catalog Mode for WooCommerce](https://plogins.com/shelfora/) - when catalog mode hides add to cart, quote products show one Add to quote button in its place, on product pages and in shop loops. Needs Shelfora 1.1.7 or later.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Quotlet Pro ==
 
 Quotlet Pro is a separate paid plugin that extends Quotlet.
